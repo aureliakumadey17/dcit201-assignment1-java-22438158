@@ -75,21 +75,24 @@ Fare: GHS 90.00
 ```
 
 I attempted to override the getRegistrationNumber() method in the Taxi class using:
-
+```
 @Override
 public String getRegistrationNumber() {
     return "Taxi Registration";
 }
+```
 
 ### Compiler Error
 
 When I compiled the Java files, the compiler produced this error:
 
+```
 Taxi.java:28: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
     public String getRegistrationNumber(){
                   ^
   overridden method is final
 1 error
+```
 
 ### Explanation
 
