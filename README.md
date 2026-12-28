@@ -183,4 +183,5 @@ This happened because abstract classes cannot be used to create objects directly
 `Schedulable` is an interface because it defines a scheduling ability that can be implemented by different notification classes. SMS and Email implement this interface, while Push does not because it is not required to support scheduling.
 
 ## AI Use Declaration
-AI tools were used to understand concepts and compile this ReadME.
+AI tools were used to understand concepts and compile this README.
+I acknowledge the use of ChatGPT as an AI tool to assist with understanding Java programming concepts, debugging errors and improving my understanding of the assignment requirements. All code was typed, reviewed and tested by me to ensure that it works as intended.
