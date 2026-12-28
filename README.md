@@ -74,3 +74,16 @@ Taxi.java:28: error: getRegistrationNumber() in Taxi cannot override getRegistra
 The error occurred because the getRegistrationNumber() method in the Vehicle class was declared using the final keyword.
 
 In Java, a method declared as final cannot be overridden by a subclass. Therefore, the Taxi class cannot provide its own implementation of this method and must use the original implementation from the Vehicle parent class.
+
+## Question 3
+Compile-Time Polymorphism
+
+Compile-time polymorphism is demonstrated through method overloading in the Payroll class. The calculateBonus() method has two versions: one accepts an Employee object and calculates a 10% bonus and the other accepts an Employee object and a percentage to calculate a bonus based on the specific rate. The compiler determines which method to call based on the arguments provided.
+
+Run-Time Polymorphism
+
+Run-time polymorphism is demonstrated through method overriding. The HourlyEmployee and CommissionEmployee classes override the calculatePay() and getRole() methods inherited from the Employee class. The Intern class overrides the getRole() method.
+
+## Why Each Employee Displays the Correct Role
+
+Although the array is declared as Employee[], it stores objects of different subclasses, including HourlyEmployee, CommissionEmployee and Intern. When toString() is called, it calls getRole() and calculatePay(). Java uses the actual object type at run time to determine which overridden methods to execute. This allows each employee to display the correct role and calculate the appropriate pay.
