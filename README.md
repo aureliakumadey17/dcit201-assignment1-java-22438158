@@ -42,3 +42,35 @@ The `MoMoWallet` class does not have a `setBalance()` method because the balance
 It also does not have a `getPin()` method because the PIN is private and should not be exposed to other classes.
 
 If the balance were public, other classes could change it directly without making a deposit or withdrawal. This could lead to incorrect balances and changes without the user's knowledge. Encapsulation protects the wallet's data and ensures that changes are made through the approved methods only.
+
+## Q2: Inheritance 
+### Class Hierarchy
+ '''        Vehicle
+            |
+     Trotro,Taxi,IntercityBus
+                        |
+                      VipBus
+'''
+
+I attempted to override the getRegistrationNumber() method in the Taxi class using:
+
+@Override
+public String getRegistrationNumber() {
+    return "Taxi Registration";
+}
+
+### Compiler Error
+
+When I compiled the Java files, the compiler produced this error:
+
+Taxi.java:28: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+    public String getRegistrationNumber(){
+                  ^
+  overridden method is final
+1 error
+
+### Explanation
+
+The error occurred because the getRegistrationNumber() method in the Vehicle class was declared using the final keyword.
+
+In Java, a method declared as final cannot be overridden by a subclass. Therefore, the Taxi class cannot provide its own implementation of this method and must use the original implementation from the Vehicle parent class.
