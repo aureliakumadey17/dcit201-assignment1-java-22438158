@@ -90,6 +90,11 @@ Although the array is declared as Employee[], it stores objects of different sub
 
 ### Question 4: Abstraction
 
+### How to run
+cd q4-abstraction
+javac *.java
+java NotificationTest
+
 **1. Attempting to Instantiate the Abstract Class**
 
 When I tried to create an object of the `Notification` class using:
