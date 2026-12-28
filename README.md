@@ -66,7 +66,8 @@ Fare: GHS 90.00
 ```
 
 ### Class Hierarchy
- ```      Vehicle
+ ```   
+ Vehicle
             |
      Trotro,Taxi,IntercityBus
                         |
