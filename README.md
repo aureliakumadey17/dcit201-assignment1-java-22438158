@@ -49,7 +49,7 @@ If the balance were public, other classes could change it directly without makin
             |
      Trotro,Taxi,IntercityBus
                         |
-                      VipBus
+                      VipBus(inherits from IntercityBus)
 '''
 
 I attempted to override the getRegistrationNumber() method in the Taxi class using:
