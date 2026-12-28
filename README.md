@@ -51,14 +51,27 @@ cd q2-inheritance
 javac *.java
 java VehicleTest
 ```
+### Output
+ ```text
+ Registration Number: GR-1111-24, Capacity: 30
+Fare: GHS 40.00
+Registration Number: GR-2222-24, Capacity: 15, Route: Tema - Sowutom
+Fare: GHS 31.00
+Registration Number: GR-3333-24, Capacity: 4, Air Conditioned: true
+Fare: GHS 45.60
+Registration Number: GR-4444-24, Capacity: 50, Company: STC
+Fare: GHS 50.00
+Registration Number: GR-5555-24, Capacity: 45, Company: VIP, WiFi: true
+Fare: GHS 90.00
+```
 
 ### Class Hierarchy
- '''        Vehicle
+ ```      Vehicle
             |
      Trotro,Taxi,IntercityBus
                         |
                       VipBus(inherits from IntercityBus)
-'''
+```
 
 I attempted to override the getRegistrationNumber() method in the Taxi class using:
 
@@ -91,7 +104,22 @@ cd q3-polymorphism
 javac *.java
 java PayrollTest
 ```
+### Output
+ ```text
+ Staff ID: S001, Name: Aurelia Kumadey, Role: Salaried, Pay: GHS 3000.0
+Staff ID: S002, Name: Jeho Asante, Role: Hourly, Pay: GHS 3500.0
+Staff ID: S003, Name: Esi Otubea Blay, Role: Commission, Pay: GHS 2500.0
+Staff ID: S100, Name: Yawala Teng, Role: Intern, Pay: GHS 1200.0
 
+Total Payroll: GHS 10200.0
+10% Bonus: GHS 300.0
+15% Bonus: GHS 450.0
+
+Aurelia Kumadey is on a fixed amount.
+Jeho Asante worked 170.0 hours.
+Esi Otubea Blay made sales of GHS 10000.0
+Yawala Teng is on a fixed amount.
+```
 
 Compile-Time Polymorphism
 
@@ -113,7 +141,18 @@ cd q4-abstraction
 javac *.java
 java NotificationTest
 ```
-
+### Output
+ ```text
+ Channel: SMS, Recipient: 0241411553, Message: Hello, this is a new text., Cost: GHS 0.05
+Channel: SMS, Recipient: 0241411553, Message: This is a long SMS message tha..., Cost: GHS 0.1
+Channel: Email, Recipient: jaquansah@gmail.com, Message: Your package will be delivered..., Cost: GHS 0.0
+Channel: Push Notification, Recipient: tok_411553818, Message: You have a new notification., Cost: GHS 0.0
+Failed! Invalid recipient!
+Total Cost: GHS 0.15000000000000002
+SMS scheduled for 2026-12-28 10:00
+SMS scheduled for 2026-12-28 10:00
+Email scheduled for 2026-12-28 10:00
+ ```
 
 **1. Attempting to Instantiate the Abstract Class**
 
