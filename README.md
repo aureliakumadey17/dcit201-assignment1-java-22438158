@@ -44,6 +44,14 @@ It also does not have a `getPin()` method because the PIN is private and should 
 If the balance were public, other classes could change it directly without making a deposit or withdrawal. This could lead to incorrect balances and changes without the user's knowledge. Encapsulation protects the wallet's data and ensures that changes are made through the approved methods only.
 
 ## Q2: Inheritance 
+
+### How to run
+```bash
+cd q2-inheritance
+javac *.java
+java VehicleTest
+```
+
 ### Class Hierarchy
  '''        Vehicle
             |
@@ -76,6 +84,15 @@ The error occurred because the getRegistrationNumber() method in the Vehicle cla
 In Java, a method declared as final cannot be overridden by a subclass. Therefore, the Taxi class cannot provide its own implementation of this method and must use the original implementation from the Vehicle parent class.
 
 ## Question 3: Polymorphism
+
+### How to run
+```bash
+cd q3-polymorphism
+javac *.java
+java PayrollTest
+```
+
+
 Compile-Time Polymorphism
 
 Compile-time polymorphism is demonstrated through method overloading in the Payroll class. The calculateBonus() method has two versions: one accepts an Employee object and calculates a 10% bonus and the other accepts an Employee object and a percentage to calculate a bonus based on the specific rate. The compiler determines which method to call based on the arguments provided.
@@ -91,9 +108,12 @@ Although the array is declared as Employee[], it stores objects of different sub
 ### Question 4: Abstraction
 
 ### How to run
+```bash
 cd q4-abstraction
 javac *.java
 java NotificationTest
+```
+
 
 **1. Attempting to Instantiate the Abstract Class**
 
@@ -118,3 +138,6 @@ This happened because abstract classes cannot be used to create objects directly
 **3. Why Schedulable Is an Interface**
 
 `Schedulable` is an interface because it defines a scheduling ability that can be implemented by different notification classes. SMS and Email implement this interface, while Push does not because it is not required to support scheduling.
+
+## AI Use Declaration
+AI tools were used to understand concepts and compile this ReadME.
