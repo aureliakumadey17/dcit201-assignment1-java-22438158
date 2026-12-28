@@ -1,3 +1,6 @@
+import java.util.ArrayList;
+import java.util.List;
+
 public class NotificationService {
     private List<Notification> notifications = new ArrayList<>();
 
