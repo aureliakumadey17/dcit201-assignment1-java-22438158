@@ -75,7 +75,7 @@ The error occurred because the getRegistrationNumber() method in the Vehicle cla
 
 In Java, a method declared as final cannot be overridden by a subclass. Therefore, the Taxi class cannot provide its own implementation of this method and must use the original implementation from the Vehicle parent class.
 
-## Question 3
+## Question 3: Polymorphism
 Compile-Time Polymorphism
 
 Compile-time polymorphism is demonstrated through method overloading in the Payroll class. The calculateBonus() method has two versions: one accepts an Employee object and calculates a 10% bonus and the other accepts an Employee object and a percentage to calculate a bonus based on the specific rate. The compiler determines which method to call based on the arguments provided.
@@ -87,3 +87,29 @@ Run-time polymorphism is demonstrated through method overriding. The HourlyEmplo
 ## Why Each Employee Displays the Correct Role
 
 Although the array is declared as Employee[], it stores objects of different subclasses, including HourlyEmployee, CommissionEmployee and Intern. When toString() is called, it calls getRole() and calculatePay(). Java uses the actual object type at run time to determine which overridden methods to execute. This allows each employee to display the correct role and calculate the appropriate pay.
+
+### Question 4: Abstraction
+
+**1. Attempting to Instantiate the Abstract Class**
+
+When I tried to create an object of the `Notification` class using:
+
+```java
+Notification notification = new Notification("0241234567", "Hello");
+```
+
+Java produced the following compilation error:
+
+```text
+Notification is abstract; cannot be instantiated
+```
+
+This happened because abstract classes cannot be used to create objects directly. They are inherited by subclasses.
+
+**2. Why Notification Is an Abstract Class**
+
+`Notification` is an abstract class because it contains common attributes and methods shared by SMS, Email and Push notifications. It also declares abstract methods that each subclass must implement differently.
+
+**3. Why Schedulable Is an Interface**
+
+`Schedulable` is an interface because it defines a scheduling ability that can be implemented by different notification classes. SMS and Email implement this interface, while Push does not because it is not required to support scheduling.
